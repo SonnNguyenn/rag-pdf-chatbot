@@ -45,7 +45,7 @@ Streamlit Chatbot
 
 Clone the repository:
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/SonnNguyenn/rag-pdf-chatbot.git
 
 Navigate into the project:
 
@@ -76,4 +76,12 @@ and RAG application testing purposes.
 
 ## Project Status
 
-Under development.
+## Project Status
+
+Core RAG pipeline and Streamlit interface implemented.
+
+- PDF ingestion: Completed
+- Embedding and vector storage: Completed
+- Semantic retrieval: Completed
+- Source inspection: Implemented
+- LLM generation: Requires active OpenAI API credits
